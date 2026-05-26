@@ -1,0 +1,19 @@
+{
+    "version": "2.0.0",
+    "command": "",
+    "args": [],
+    "tasks": [
+        {
+            "label": "Build",
+            "type": "shell",
+            "command": "odin",
+            "args": [
+                "build",
+
+                "${workspaceFolder}",
+                "-debug",
+            ],
+            "group": "build"
+        }
+    ]
+}
