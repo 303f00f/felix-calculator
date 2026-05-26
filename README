@@ -1,0 +1,4 @@
+you will have to compile this odin project yourself just run odin build on this directoty
+
+onet thing, the tinyexpr library in libraries/tinyexpr you might have to compile a new one yoursel fif
+if your not on windows
